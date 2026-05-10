@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al-Khansa Secondary School</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body { 
+      font-family: 'Segoe UI', sans-serif; 
+      background-color: #f2efef; 
+      overflow-x: hidden; 
+    }
+
+    nav {
+      background: linear-gradient(-45deg, #0a2f44, #163a6b, #005f8d, #0a2f44);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      padding: 10px 40px;
+      display: flex;
+      align-items: center;
+      min-height: 65px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .nav-logo { display: flex; align-items: center; gap: 99px; text-decoration: none; margin-right: auto; }
+    .school-logo { height: 50px; width: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    .logo-text { color: #fff; font-size: 1.1rem; font-weight: 700; white-space: nowrap; }
+    .nav-links { list-style: none; display: flex; gap: 15px; }
+    .nav-links a { color: #fff; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 8px 12px; transition: 0.3s; }
+    .nav-links a.active { border-bottom: 2px solid #fff; padding-bottom: 5px; }
+
+    .about-header {
+      width: 100%;
+      height: 240px; 
+      background: linear-gradient(to bottom, #024a70 0%, #05141c 100%); 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #ffffff; 
+      text-align: center;
+      border-bottom: 4px solid #005f8d; 
+    }
+
+    .about-header h1 { 
+      font-size: 3rem; 
+      font-weight: 900; 
+      margin-bottom: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .about-header p { 
+      font-size: 1.3rem; 
+      opacity: 0.9; 
+      font-weight: 300;
+      font-style: italic;
+      max-width: 800px;
+    }
+
+    .slider-section { 
+      width: 100%; 
+      margin-top: 60px; 
+      padding-bottom: 60px; 
+    }
+
+    .slider-container { 
+      position: relative; 
+      width: 90%; 
+      max-width: 1100px; 
+      height: 500px; 
+      margin: 0 auto; 
+      overflow: hidden; 
+      border-radius: 20px; 
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25); 
+    }
+
+    .slider { display: flex; height: 100%; transition: transform 0.8s cubic-bezier(0.45, 0, 0.55, 1); }
+    .slide { min-width: 100%; position: relative; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+    
+    .slide-caption { 
+      position: absolute; 
+      bottom: 0; 
+      width: 100%; 
+      background: linear-gradient(transparent, rgba(0,0,0,0.85)); 
+      color: white; 
+      padding: 50px 30px; 
+      text-align: center; 
+    }
+    
+    .dots { display: flex; justify-content: center; gap: 12px; margin-top: 35px; }
+    .dot { width: 35px; height: 6px; background: #bbb; border-radius: 10px; cursor: pointer; transition: 0.4s; }
+    .dot.active { background: #0a2f44; width: 65px; }
+
+    .stats-features {
+      padding: 60px 5%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+      border-radius: 10px;
+      border: 1px solid #e0e0e0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    }
+
+    .card h3 { color: #0a2f44; font-size: 1.6rem; margin-bottom: 10px; }
+    .card h2 { color: #1a1a1a; font-size: 2.5rem; margin-bottom: 5px; }
+    .card p { color: #666; font-size: 1.1rem; }
+
+    footer { background: #0a2f44; color: white; text-align: center; padding: 30px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img class="school-logo" src="Logo School.jpg" alt="Logo">
+    <span class="logo-text">Al-Khansa School</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="Log In.html">Log In</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="Register.html">Register</a></li>
+
+
+    
+  </ul>
+</nav>
+
+<div class="about-header">
+  <h1>Empowering Excellence</h1>
+  <p>"Inspiring minds, shaping futures and building generations of leaders since 2004"</p>
+</div>
+
+<section class="slider-section">
+  <div class="slider-container">
+    <div class="slider" id="mainSlider">
+      <div class="slide"><img src="Event 4.jpg"><div class="slide-caption"><h3>Innovation Hub</h3><p>Fostering creativity through modern workshops.</p></div></div>
+      <div class="slide"><img src="Event 1.jpg"><div class="slide-caption"><h3>Active Learning</h3><p>Engaging students in practical and skill-based activities.</p></div></div>
+      <div class="slide"><img src="Event 2.jpg"><div class="slide-caption"><h3>Community Unity</h3><p>Working together for a cleaner and better environment.</p></div></div>
+      <div class="slide"><img src="Event 3.jpg"><div class="slide-caption"><h3>National Pride</h3><p>Celebrating our heritage and core values every day.</p></div></div>
+      <div class="slide"><img src="\Event 5.jpg"><div class="slide-caption"><h3>Academic Success</h3><p>Excellence in education and collaborative study groups.</p></div></div>
+    </div>
+  </div>
+  <div class="dots" id="dotsContainer">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+    <span class="dot" onclick="goToSlide(3)"></span>
+    <span class="dot" onclick="goToSlide(4)"></span>
+  </div>
+</section>
+
+<section class="stats-features">
+  <div class="stats-row">
+    <div class="card"><h3>Students</h3><p>Motivated students with a positive mindset</p></div>
+    <div class="card"><h3>Learning</h3><p>Modern education system</p></div>
+    <div class="card"><h3>Community</h3><p>Strong school environment</p></div>
+  </div>
+  <div class="stats-row">
+    <div class="card"><h2>1000+</h2><p>Enrolled Students</p></div>
+    <div class="card"><h2>100+</h2><p>Qualified Teachers</p></div>
+    <div class="card"><h2>20+</h2><p>Years of Excellence</p></div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Al-Khansa Secondary School</p>
+</footer>
+
+<script>
+  const slider = document.getElementById('mainSlider');
+  const dots = document.querySelectorAll('.dot');
+  let index = 0;
+
+  function update() {
+    slider.style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((d, i) => d.classList.toggle('active', i === index));
+  }
+
+  function next() {
+    index = (index + 1) % dots.length;
+    update();
+  }
+
+  function goToSlide(n) {
+    index = n;
+    update();
+  }
+
+  setInterval(next, 5000);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In - Al-Khansa Secondary School</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background-color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; }
+
+    nav {
+      background: linear-gradient(-45deg, #0a2f44, #163a6b, #005f8d, #0a2f44);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      padding: 10px 40px;
+      display: flex;
+      align-items: center;
+      min-height: 65px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .nav-logo { display: flex; align-items: center; gap: 99px; text-decoration: none; margin-right: auto; }
+    .school-logo { height: 50px; width: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    .logo-text { color: #fff; font-size: 1.1rem; font-weight: 700; white-space: nowrap; }
+    .nav-links { list-style: none; display: flex; gap: 15px; }
+    .nav-links a { color: #fff; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 8px 12px; transition: 0.3s; }
+    .nav-links a.active { border-bottom: 2px solid #ffffff; padding-bottom: 5px; }
+    .nav-links a:hover { background: rgba(255, 255, 255, 0.1); border-radius: 4px; }
+
+    .login-header {
+      width: 100%;
+      height: 180px; 
+      background: linear-gradient(to bottom, #024a70 0%, #05141c 100%); 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #ffffff; 
+      text-align: center;
+      border-bottom: 4px solid #005f8d; 
+    }
+
+    .login-header h1 { 
+      font-size: 2.5rem; 
+      font-weight: 900; 
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .login-section {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      background-color: #ffffff;
+    }
+
+    .login-card {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+      border: 1px solid #f0f0f0;
+    }
+
+    .login-card h2 { color: #0a2f44; margin-bottom: 10px; font-size: 1.8rem; font-weight: 800; }
+    .login-card p { color: #555; margin-bottom: 25px; font-size: 0.95rem; }
+    
+    .input-group { margin-bottom: 20px; text-align: left; }
+    .input-group label { display: block; margin-bottom: 8px; color: #0a2f44; font-weight: 700; font-size: 0.85rem; }
+    
+    input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 14px;
+      border: 1.5px solid #ddd;
+      border-radius: 12px;
+      font-size: 1rem;
+      outline: none;
+      transition: 0.3s;
+      background: #fdfdfd;
+    }
+
+    input:focus { border-color: #005f8d; box-shadow: 0 0 10px rgba(0,95,141,0.1); }
+
+    .form-options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+      font-size: 0.85rem;
+    }
+
+    .form-options label { color: #444; cursor: pointer; display: flex; align-items: center; gap: 5px; font-weight: 500; }
+    .form-options a { color: #005f8d; text-decoration: none; font-weight: 700; }
+
+    .btn-login {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(to right, #0a2f44, #005f8d);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    .btn-login:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(10, 47, 68, 0.3); }
+    
+    .back-link { margin-top: 25px; display: block; color: #555; text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    .back-link:hover { color: #0a2f44; }
+
+    footer { background: #0a2f44; color: white; text-align: center; padding: 30px; margin-top: 40px; }
+
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img class="school-logo" src="Logo School.jpg" alt="Logo">
+    <span class="logo-text">Al-Khansa School</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="login.html" class="active">Log In</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="Register.html">Register</a></li>
+  </ul>
+</nav>
+
+<div class="login-header">
+  <h1>Account Login</h1>
+</div>
+
+<section class="login-section">
+  <div class="login-card">
+    <h2>Welcome Back</h2>
+    <p>Please enter your details to access your portal</p>
+    
+    <form id="loginForm">
+      <div class="input-group">
+        <label>Email Address</label>
+        <input type="email">
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password">
+      </div>
+
+      <div class="form-options">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="Forget password.html">Forgot password?</a>
+
+      </div>
+
+      <button type="submit" class="btn-login">Login Now</button>
+    </form>
+    
+    <a href="index.html" class="back-link">← Back to Homepage</a>
+  </div>
+</section>
+<footer>
+  <p>&copy; 2026 Al-Khansa Secondary School</p>
+</footer>
+
+</body>
+</html>

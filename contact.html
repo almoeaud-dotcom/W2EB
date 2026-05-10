@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Al-Khansa Secondary School</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background-color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; }
+
+    nav {
+      background: linear-gradient(-45deg, #0a2f44, #163a6b, #005f8d, #0a2f44);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      padding: 10px 40px;
+      display: flex;
+      align-items: center;
+      min-height: 65px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .nav-logo { display: flex; align-items: center; gap: 99px; text-decoration: none; margin-right: auto; }
+    .school-logo { height: 50px; width: 50px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    .logo-text { color: #fff; font-size: 1.1rem; font-weight: 700; white-space: nowrap; }
+    .nav-links { list-style: none; display: flex; gap: 15px; }
+    .nav-links a { color: #fff; text-decoration: none; font-size: 0.9rem; font-weight: 500; padding: 8px 12px; transition: 0.3s; }
+    .nav-links a.active { border-bottom: 2px solid #ffffff; padding-bottom: 5px; }
+    .nav-links a:hover { background: rgba(255, 255, 255, 0.1); border-radius: 4px; }
+
+    .contact-header {
+      width: 100%;
+      height: 180px; 
+      background: linear-gradient(to bottom, #024a70 0%, #05141c 100%); 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #ffffff; 
+      text-align: center;
+      border-bottom: 4px solid #005f8d; 
+    }
+
+    .contact-header h1 { 
+      font-size: 2.5rem; 
+      font-weight: 900; 
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .contact-header p {
+      font-size: 1rem;
+      font-weight: 300;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    .contact-section {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      background-color: #ffffff;
+    }
+
+    .contact-wrapper {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 950px;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr; 
+      gap: 50px;
+      border: 1px solid #f0f0f0;
+    }
+
+    .contact-info h2 { color: #0a2f44; margin-bottom: 15px; font-size: 1.8rem; font-weight: 800; }
+    .contact-info p { color: #444; margin-bottom: 15px; display: flex; align-items: center; gap: 10px; font-size: 0.95rem; }
+    .icon { font-size: 1.2rem; }
+
+    .contact-form h3 { color: #0a2f44; margin-bottom: 20px; font-weight: 700; }
+    input, textarea {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      border: 1.5px solid #ddd;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      outline: none;
+      transition: 0.3s;
+      background: #fdfdfd;
+    }
+    textarea { height: 120px; resize: none; }
+    input:focus, textarea:focus { border-color: #005f8d; box-shadow: 0 0 10px rgba(0,95,141,0.1); }
+
+    .btn-send {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(to right, #0a2f44, #005f8d);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+    .btn-send:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(10, 47, 68, 0.3); }
+
+    footer { 
+      background: #0a2f44; 
+      color: white; 
+      text-align: center; 
+      padding: 30px; 
+      margin-top: 40px; 
+    }
+
+    @media (max-width: 768px) {
+      .contact-wrapper { grid-template-columns: 1fr; }
+      .contact-header h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img class="school-logo" src="Logo School.jpg" alt="Logo">
+    <span class="logo-text">Al-Khansa School</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="Log In.html">Log In</a></li>
+    <li><a href="contact.html" class="active">Contact Us</a></li>
+    <li><a href="Register.html">Register</a></li>
+  </ul>
+</nav>
+
+<div class="contact-header">
+  <h1>Get In Touch</h1>
+  <p>We are here to answer your questions and support your journey</p>
+</div>
+
+<section class="contact-section">
+  <div class="contact-wrapper">
+    <div class="contact-info">
+      <h2>📞 Contact Information</h2>
+      <p>Feel free to reach out to us during school hours</p>
+      <br>
+      <p><span class="icon">📍</span> Amman, Jordan</p>
+      <p><span class="icon">📞</span> 0800-123-456</p>
+      <p><span class="icon">📧</span> schoolkhansa27@gmail.com</p>
+      <p><span class="icon">🕐</span> Sun - Thu: 7:30 AM - 3:00 PM</p>
+      
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108343.8340150997!2d35.842777!3d31.953949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151b5fef72856f61%3A0x643195f2d658595a!2sAmman!5e0!3m2!1sen!2sjo!4v1614765000000!5m2!1sen!2sjo" 
+        width="100%" height="180" style="border-radius:15px; border:none; margin-top: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="contact-form">
+      <h3>Send us a message</h3>
+      <form onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Mobile Number" required oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="How can we help you?" required></textarea>
+        <button type="submit" class="btn-send">Send Message ✉️</button>
+        <p id="success-msg" style="color:#2ecc71; margin-top:15px; display:none; font-weight: 700; font-size: 0.95rem;">✅ Your message has been sent successfully!</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Al-Khansa Secondary School </p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('success-msg').style.display = 'block';
+    e.target.reset();
+    setTimeout(() => {
+      document.getElementById('success-msg').style.display = 'none';
+    }, 4000);
+  }
+</script>
+
+</body>
+</html>
